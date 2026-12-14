@@ -29,7 +29,7 @@
 | **Block** | `html/hosts.html` | A hosts-file builder (copy or download), one-line install commands per OS, flush DNS commands, links to maintained lists for Pi-hole. |
 | **Block** | `html/dns.html` | Free and paid private DNS comparison (AdGuard, Mullvad, Control D, NextDNS, Quad9, Pi-hole...) with setup steps per device. |
 | **Reset** | `html/reset.html` | A saved checklist to delete advertising IDs and turn off personalization at Google (including the [My Ad Center hard link](https://myadcenter.google.com/personalizationoff?n=true)), Amazon, Microsoft and more, plus a full Meta section: reset (clear and disconnect off-Meta activity, ad partners, audience lists), poison (decoy interests, hide-ad training) and nuke. |
-| **Reset** | `html/brokers.html` | A free, DIY take on Incogni, DeleteMe and Cloaked: masking tools (email aliases, virtual numbers and cards), California DROP and other free tools, a saved opt-out checklist for the big people-search and marketing brokers, and a GDPR / CCPA / US state deletion letter generator (copy, download or open in your email app; nothing is stored). |
+| **Reset** | `html/brokers.html` | A free, DIY take on Incogni, DeleteMe and Cloaked: masking tools (email aliases, virtual numbers and cards), California DROP, the open-source f*ck_data_brokers script and other free tools, a saved opt-out checklist for the big people-search and marketing brokers, and a GDPR / CCPA / US state deletion letter generator (copy, download or open in your email app; nothing is stored). |
 | **Reset** | `html/hygiene.html` | A weekly scrub checklist, per-browser settings, extensions, auto-clear policies (Firefox `policies.json`, Chrome `.reg`), and throwaway sessions: pros, cons and free disposable-browser options (containers, profiles, Tor / Mullvad Browser, Windows Sandbox, remote browsers). |
 | **Blur** | `html/fingerprint.html` | A private, in-browser fingerprint check that shows which signals change between sessions, plus tiered anti-fingerprinting picks (Brave, Firefox, Safari, Mullvad, Tor, JShelter, CanvasBlocker, Chromixer). |
 
@@ -148,7 +148,7 @@ This rewrites canonical URLs, Open Graph and Twitter tags, JSON-LD, the 404 page
 
 ## Credits and inspiration
 
-[Chaff](https://github.com/immutabledev/chaff) · [TrackMeNot](https://trackmenot.io/) · [AdNauseam](https://adnauseam.io/) · [Fauxx](https://github.com/digital-grease/fauxx) · [StevenBlack/hosts](https://github.com/StevenBlack/hosts) · [AmIUnique](https://amiunique.org/) · [EFF Cover Your Tracks](https://coveryourtracks.eff.org/)
+[Chaff](https://github.com/immutabledev/chaff) · [TrackMeNot](https://trackmenot.io/) · [AdNauseam](https://adnauseam.io/) · [Fauxx](https://github.com/digital-grease/fauxx) · [f*ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) · [StevenBlack/hosts](https://github.com/StevenBlack/hosts) · [AmIUnique](https://amiunique.org/) · [EFF Cover Your Tracks](https://coveryourtracks.eff.org/)
 
 Fonts: [Press Start 2P](https://fonts.google.com/specimen/Press+Start+2P) and [VT323](https://fonts.google.com/specimen/VT323), both under the SIL Open Font License.
 

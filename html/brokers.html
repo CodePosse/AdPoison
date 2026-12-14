@@ -106,7 +106,7 @@
           <h2 id="compare-title">What the paid services do, and the free way</h2>
           <p>Paid services are worth it if your time is worth more than the fee, especially for repeat removals. They don't have special powers: they use the same opt-out forms and privacy laws you can.</p>
         </div>
-        <div class="table-wrap">
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Paid removal and masking services compared with free equivalents">
           <table>
             <caption>Paid removal and masking services compared with free equivalents</caption>
             <thead><tr><th scope="col">Service</th><th scope="col">Price</th><th scope="col">What it does</th><th scope="col">Free equivalent</th></tr></thead>
@@ -116,6 +116,7 @@
               <tr><th scope="row"><a href="https://cloaked.com/">Cloaked</a></th><td><span class="pill pill--paid">Subscription</span></td><td>Masked emails, phone numbers and cards per site, plus broker removal.</td><td><a href="#mask">Free aliases and virtual numbers</a></td></tr>
               <tr><th scope="row"><a href="https://www.optery.com/">Optery</a></th><td><span class="pill">Free scan</span> <span class="pill pill--paid">Paid removal</span></td><td>Shows screenshots of where you're listed; paid plans remove them.</td><td>Use the free scan to find listings, then opt out yourself</td></tr>
               <tr><th scope="row"><a href="https://easyoptouts.com/">EasyOptOuts</a></th><td><span class="pill pill--paid">Low-cost yearly</span></td><td>Automated opt-outs at a fraction of the big names' price.</td><td>The cheapest middle ground if you'd rather not DIY</td></tr>
+              <tr><th scope="row"><a href="https://github.com/gary23w/f-ck_data_brokers">f*ck_data_brokers</a></th><td><span class="pill">Free</span> <span class="pill">Open source</span></td><td>A Python script that pulls 700+ brokers from the state registries, writes deletion letters citing your privacy law and sends them from your own mailbox, on a schedule if you like.</td><td>It <em>is</em> the free version of Incogni. Needs Python and an email app password.</td></tr>
               <tr><th scope="row"><a href="https://privacy.ca.gov/drop/">California DROP</a></th><td><span class="pill">Free</span></td><td>One state-run request to every registered data broker, repeated by law every 45 days.</td><td>It <em>is</em> the free option. California residents only.</td></tr>
             </tbody>
           </table>
@@ -156,6 +157,10 @@
           <li>
             <label class="check" for="check-drop"><input type="checkbox" value="drop" id="check-drop" aria-labelledby="check-drop-text"><span id="check-drop-text"><strong>California residents: submit a DROP request.</strong> <small>One free, state-run request reaches 600+ registered data brokers. Brokers have had to process it since August 1, 2026, and must re-check every 45 days, so it keeps working.</small></span></label>
             <p class="mt-1"><a class="btn btn--sm btn--teal" href="https://privacy.ca.gov/drop/">Open DROP</a></p>
+          </li>
+          <li>
+            <label class="check" for="check-fdb"><input type="checkbox" value="fdb" id="check-fdb" aria-labelledby="check-fdb-text"><span id="check-fdb-text"><strong>Anywhere: run f*ck_data_brokers</strong>, a free, open-source (MIT) Python script that does what Incogni charges for. <small>It pulls 700+ brokers from the California, Oregon and Texas registries, writes a deletion letter under GDPR, CCPA, PIPEDA or your local law, and sends it from your own mailbox. It can also re-run weekly. Use an alias email, and expect some brokers to reply with forms or ID requests.</small></span></label>
+            <p class="mt-1"><a class="btn btn--sm btn--teal" href="https://github.com/gary23w/f-ck_data_brokers">f*ck_data_brokers on GitHub</a></p>
           </li>
           <li>
             <label class="check" for="check-google-results"><input type="checkbox" value="google-results" id="check-google-results" aria-labelledby="check-google-results-text"><span id="check-google-results-text"><strong>Google Results about you</strong>: get alerts when your phone, email or home address shows up in Search, and request removal in one tap. <small>Removes it from Google, not from the source site, but that's where most people find you.</small></span></label>
